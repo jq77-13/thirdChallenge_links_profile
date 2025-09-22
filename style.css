@@ -1,0 +1,96 @@
+@font-face {
+  font-family: 'Inter-Bold'; /* 自訂的字體名稱 */
+  src: url('assets/fonts/static/Inter-Bold.ttf') format('truetype'); /* 字體檔案的路徑 */
+}
+@font-face {
+  font-family: 'Inter-Regular'; /* 自訂的字體名稱 */
+  src: url('assets/fonts/static/Inter-Regular.ttf') format('truetype'); /* 字體檔案的路徑 */
+}
+@font-face {
+  font-family: 'Inter-SemiBold'; /* 自訂的字體名稱 */
+  src: url('assets/fonts/static/Inter-SemiBold.ttf') format('truetype'); /* 字體檔案的路徑 */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(0, 0%, 8%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-container {
+  display: flex;
+  background-color: hsl(0, 0%, 12%);
+  flex-direction: column;
+  /* justify-content: center; */
+  /* align-items: center; */
+  width: 384px;
+  height: 632px;
+  border-radius: 10px;
+  margin-top: 210px;
+}
+
+.button {
+  background-color: hsl(0, 0%, 20%);
+  color: white;
+  padding: 12px;
+  font-family: Inter-SemiBold;
+  text-align: center;
+  font-size: 14px;
+  cursor: pointer;
+  width: 300px;
+  display: block;
+  margin: 14px auto; 
+  border-radius: 8px;
+  border: none;
+}
+
+.button:hover {
+  color: hsl(0, 0%, 8%);
+  background-color: hsl(75, 94%, 57%);
+  font-family: Inter-SemiBold;
+  cursor: pointer;
+}
+
+img {
+  border-radius: 50%;
+  display: block;
+  margin: auto;
+  width: 100px;
+  margin-top: 40px;
+}
+
+h1, h3, p {
+  text-align: center;
+}
+
+h1 {
+  font-family: Inter-SemiBold;
+  color: hsl(0, 0%, 100%);
+  font-size: 24px;
+  padding-top: 30px;
+}
+
+h3 {
+  font-family: Inter-SemiBold;
+  font-weight: 400;
+  font-size: 14px;
+  color: hsl(75, 94%, 57%);
+  padding-top: 10px;
+}
+
+p {
+  font-family: Inter-Regular;
+  font-weight: 400;
+  font-size: 14px;
+  color: hsl(0, 0%, 100%);
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
